@@ -1,0 +1,2 @@
+package tn.epi.treatmentservice.repo;import org.springframework.data.jpa.repository.JpaRepository;import tn.epi.treatmentservice.domain.TreatmentRecord;
+public interface TreatmentRepository extends JpaRepository<TreatmentRecord,Long>{}

@@ -1,0 +1,9 @@
+server: { port: 8082 }
+spring:
+ application: { name: collection-service }
+ datasource: { url: jdbc:postgresql://localhost:5432/collection_db, username: ecotrack, password: ecotrack_dev }
+ jpa: { hibernate: { ddl-auto: validate }, open-in-view: false }
+ flyway: { enabled: true }
+ rabbitmq: { host: localhost, port: 5672, username: ecotrack, password: ecotrack_dev }
+ security: { oauth2: { resourceserver: { jwt: { issuer-uri: http://localhost:8080/realms/ecotrack } } } }
+ecotrack: { waste-url: http://localhost:8081 }

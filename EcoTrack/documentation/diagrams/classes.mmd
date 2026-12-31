@@ -1,0 +1,6 @@
+classDiagram
+ class WasteType { Long id; String name; String description; boolean recyclable }
+ class CollectionRequest { Long id; Long wasteTypeId; String collectionPoint; Double estimatedKg; String status }
+ class TreatmentRecord { Long id; Long collectionId; Double receivedKg; Double recycledKg; String process }
+ WasteType "1" --> "many" CollectionRequest : référence logique
+ CollectionRequest "1" --> "many" TreatmentRecord : référence logique

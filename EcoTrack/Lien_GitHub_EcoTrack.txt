@@ -1,0 +1,2 @@
+Remplacer par l'URL réelle après création et publication du dépôt GitHub public :
+https://github.com/VOTRE-PSEUDO/EcoTrack-Smart-Waste-Management

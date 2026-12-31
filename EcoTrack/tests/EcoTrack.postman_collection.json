@@ -1,0 +1,56 @@
+{
+  "info": {
+    "name": "EcoTrack API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Lister types déchets",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8081/api/waste-types"
+      }
+    },
+    {
+      "name": "Créer type déchet",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Verre\",\"description\":\"Bouteilles et bocaux\",\"recyclable\":true}"
+        },
+        "url": "http://localhost:8081/api/waste-types"
+      }
+    },
+    {
+      "name": "Créer collecte - OpenFeign + RabbitMQ",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"wasteTypeId\":1,\"collectionPoint\":\"Point central - Bloc A\",\"estimatedKg\":25.5}"
+        },
+        "url": "http://localhost:8082/api/collections"
+      }
+    },
+    {
+      "name": "Lister traitements",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8083/api/treatments"
+      }
+    }
+  ]
+}

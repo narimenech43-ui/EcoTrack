@@ -1,0 +1,7 @@
+server: { port: 8081 }
+spring:
+ application: { name: waste-service }
+ datasource: { url: jdbc:postgresql://localhost:5432/waste_db, username: ecotrack, password: ecotrack_dev }
+ jpa: { hibernate: { ddl-auto: validate }, open-in-view: false }
+ flyway: { enabled: true }
+ security: { oauth2: { resourceserver: { jwt: { issuer-uri: http://localhost:8080/realms/ecotrack } } } }

@@ -1,0 +1,3 @@
+package tn.epi.treatmentservice;
+import org.springframework.boot.SpringApplication;import org.springframework.boot.autoconfigure.SpringBootApplication;
+@SpringBootApplication  public class TreatmentServiceApplication{public static void main(String[]a){SpringApplication.run(TreatmentServiceApplication.class,a);}}

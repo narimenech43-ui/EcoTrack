@@ -1,0 +1,7 @@
+server: { port: 8083 }
+spring:
+ application: { name: treatment-service }
+ datasource: { url: jdbc:postgresql://localhost:5432/treatment_db, username: ecotrack, password: ecotrack_dev }
+ jpa: { hibernate: { ddl-auto: validate }, open-in-view: false }
+ flyway: { enabled: true }
+ security: { oauth2: { resourceserver: { jwt: { issuer-uri: http://localhost:8080/realms/ecotrack } } } }

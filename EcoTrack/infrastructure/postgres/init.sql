@@ -1,0 +1,1 @@
+CREATE DATABASE waste_db; CREATE DATABASE collection_db; CREATE DATABASE treatment_db;

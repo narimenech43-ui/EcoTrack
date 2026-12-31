@@ -1,0 +1,1 @@
+-- Migration initiale gérée par Flyway.

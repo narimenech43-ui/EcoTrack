@@ -1,0 +1,13 @@
+flowchart TB
+ React --> Gateway[API Gateway - à intégrer]
+ Gateway --> Keycloak[Keycloak JWT]
+ Gateway --> Waste[Waste Service]
+ Gateway --> Collection[Collection Service]
+ Gateway --> Treatment[Treatment Service]
+ Collection -->|OpenFeign| Waste
+ Collection -->|CollectionCreatedEvent| RabbitMQ[(RabbitMQ)]
+ RabbitMQ --> Notification[Notification Service]
+ Notification --> Email[SMTP]
+ Waste --> DB1[(Waste DB)]
+ Collection --> DB2[(Collection DB)]
+ Treatment --> DB3[(Treatment DB)]

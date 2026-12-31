@@ -1,0 +1,12 @@
+server: { port: 8084 }
+spring:
+ application: { name: notification-service }
+ rabbitmq: { host: localhost, port: 5672, username: ecotrack, password: ecotrack_dev }
+ mail:
+  host: ${SMTP_HOST:localhost}
+  port: ${SMTP_PORT:1025}
+  username: ${SMTP_USERNAME:}
+  password: ${SMTP_PASSWORD:}
+  properties.mail.smtp.auth: false
+  properties.mail.smtp.starttls.enable: false
+ecotrack: { notification: { to: ${NOTIFICATION_TO:demo@example.com} } }

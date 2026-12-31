@@ -1,0 +1,2 @@
+package tn.epi.collectionservice.repo;import org.springframework.data.jpa.repository.JpaRepository;import tn.epi.collectionservice.domain.CollectionRequest;
+public interface CollectionRepository extends JpaRepository<CollectionRequest,Long>{}

@@ -1,0 +1,1 @@
+CREATE TABLE collection_requests(id BIGSERIAL PRIMARY KEY,waste_type_id BIGINT NOT NULL,collection_point VARCHAR(160) NOT NULL,estimated_kg DOUBLE PRECISION NOT NULL,status VARCHAR(20) NOT NULL,created_at TIMESTAMPTZ NOT NULL);
